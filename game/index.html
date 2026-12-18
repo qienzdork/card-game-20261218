@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidebound — Duel of the Four Lanterns</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <section id="table" aria-label="Tidebound duel table">
+    <header id="foe-bar" class="hero-bar foe"></header>
+    <div id="foe-hand" class="hand foe-hand" aria-label="Opponent hand, face up"></div>
+
+    <section id="arena">
+      <div id="played-foe" class="played-slot"></div>
+      <div id="centre">
+        <div id="turn-banner">TIDEBOUND</div>
+        <div id="resonance" title="Play two cards of the same lantern suit in one turn for +3 Resonance"></div>
+        <div id="log" aria-live="polite"></div>
+        <div id="controls">
+          <button id="end-turn" type="button">End Turn ⏎</button>
+          <button id="restart" type="button">↻ Restart (R)</button>
+          <button id="help-btn" type="button">? Rules (H)</button>
+        </div>
+      </div>
+      <div id="played-you" class="played-slot"></div>
+    </section>
+
+    <div id="your-hand" class="hand your-hand" aria-label="Your hand"></div>
+    <footer id="your-bar" class="hero-bar you"></footer>
+    <div id="fx-layer"></div>
+  </section>
+
+  <section id="overlay"></section>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
